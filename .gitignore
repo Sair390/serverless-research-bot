@@ -1,0 +1,28 @@
+# Credentials — never commit
+*.json
+sa.json
+service-account*.json
+*-credentials.json
+GCP/
+GCP (Dontshare)/
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

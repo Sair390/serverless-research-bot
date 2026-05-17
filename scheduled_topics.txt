@@ -1,0 +1,6 @@
+# Scheduled research topics — one per line
+# Lines starting with # are ignored
+# Upload this to GCS: gsutil cp scheduled_topics.txt gs://research-agent-bucket/config/scheduled_topics.txt
+
+# Add your research topics here — one per line
+# Upload to GCS: gsutil cp scheduled_topics.txt gs://research-agent-bucket/config/scheduled_topics.txt

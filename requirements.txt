@@ -1,0 +1,8 @@
+google-cloud-storage>=2.10.0
+google-cloud-secret-manager>=2.16.0
+google-api-python-client>=2.100.0
+google-auth>=2.22.0
+requests>=2.31.0
+functions-framework>=3.4.0
+markdown>=3.4.0
+fpdf2>=2.7.9
